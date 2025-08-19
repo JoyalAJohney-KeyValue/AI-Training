@@ -1,0 +1,7 @@
+google-adk
+litellm
+python-dotenv
+yfinance
+mcp
+psutil
+google-generativeai
